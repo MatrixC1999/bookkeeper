@@ -1,2 +1,1 @@
-# bookkeeper
-book reviews
+# coding-project-template
